@@ -26,4 +26,4 @@ jobs:
           MC_HOST: ${{ secrets.MC_HOST }}
           MC_PORT: ${{ secrets.MC_PORT }}
           MC_USERNAME: ${{ secrets.MC_USERNAME }}
-          MC_OFFLINE: "true"
+          MC_OFFLINE: "false"
